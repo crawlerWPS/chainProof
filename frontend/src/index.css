@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #172033;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.card {
+  @apply rounded-lg border border-slate-200 bg-white shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-md bg-bank px-3 py-2 text-sm font-medium text-white hover:bg-navy disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center gap-2 rounded-md border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50;
+}
+
+.badge {
+  @apply rounded-full px-2 py-1 text-xs font-medium;
+}
+
+.input {
+  @apply rounded-md border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-bank;
+}

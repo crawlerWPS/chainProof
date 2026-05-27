@@ -1,0 +1,1 @@
+from .general_extract_prompt import GENERAL_EXTRACT_PROMPT as CONTRACT_EXTRACT_PROMPT

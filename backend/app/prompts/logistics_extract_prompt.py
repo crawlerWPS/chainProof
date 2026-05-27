@@ -1,0 +1,1 @@
+from .general_extract_prompt import GENERAL_EXTRACT_PROMPT as LOGISTICS_EXTRACT_PROMPT
